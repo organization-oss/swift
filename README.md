@@ -19,5 +19,5 @@ swift test
 ## Use
 
 ```bash
-Add `.package(url: "https://github.com/gardusi-gustavo/package-swift.git", from: "0.1.0")`.
+Add `.package(url: "https://github.com/organization-oss/package-swift.git", from: "0.1.0")`.
 ```
